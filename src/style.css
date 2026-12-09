@@ -432,8 +432,11 @@ h2 {
   padding: 24px;
 }
 
+.project-info h2,
 .project-info h3 {
   font-size: 21px;
+  letter-spacing: normal;
+  line-height: 1.25;
   margin: 18px 0 12px;
   color: #173a56;
 }
@@ -452,6 +455,55 @@ h2 {
 
 .project-info>a:hover {
   color: #1d4ed8;
+}
+
+.project-detail {
+  max-width: 920px;
+  padding-top: clamp(36px, 7vw, 80px);
+}
+
+.project-back {
+  display: inline-block;
+  margin-bottom: 36px;
+}
+
+.project-intro h1 {
+  font-size: clamp(36px, 7vw, 72px);
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+  margin-bottom: 18px;
+}
+
+.project-summary,
+.project-overview p {
+  max-width: 65ch;
+  color: #47647b;
+  font-size: 18px;
+}
+
+.project-image {
+  display: block;
+  max-width: 100%;
+  max-height: 640px;
+  width: auto;
+  height: auto;
+  margin: 32px auto 0;
+  border: 1px solid rgba(108, 166, 205, 0.4);
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(41, 93, 131, 0.12);
+}
+
+.project-overview {
+  margin-top: 40px;
+}
+
+.project-overview h2 {
+  font-size: clamp(26px, 4vw, 36px);
+  margin-bottom: 12px;
+}
+
+.project-overview p {
+  margin-bottom: 0;
 }
 
 /* ==========================================
